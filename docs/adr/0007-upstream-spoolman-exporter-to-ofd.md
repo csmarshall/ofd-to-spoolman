@@ -1,6 +1,6 @@
 # 0007. Upstream route: propose a Spoolman exporter to OFD
 
-- Status: Proposed
+- Status: Accepted (exporter merged upstream 2026-11-06 as OFD PR #878)
 - Date: 2026-10-15 (plan approved; updated 2026-10-23)
 
 ## Context

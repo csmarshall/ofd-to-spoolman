@@ -1,6 +1,6 @@
 # 0004. Merge policy: SpoolmanDB wins on duplicates, with a conflict report
 
-- Status: Accepted
+- Status: Superseded by [0009](0009-ofd-catalog-wins-on-overlap.md) (proposed)
 - Date: 2026-10-14 (the rule is in the initial import commit [0a4baae](https://github.com/csmarshall/ofd-to-spoolman/commit/0a4baae); the conflict report was filed the same day as [#15](https://github.com/csmarshall/ofd-to-spoolman/issues/15))
 
 ## Context

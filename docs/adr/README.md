@@ -13,8 +13,9 @@ Roughly [MADR](https://adr.github.io/madr/): title, Status, Date, Context, Decis
 | [0001](0001-first-party-catalog-sources.md) | Catalog values come from first-party vendor sources only | Accepted | 2026-10-21 |
 | [0002](0002-ofd-size-uuid-ids.md) | Catalog ids are `ofd_<size uuid>` | Accepted | 2026-10-15 |
 | [0003](0003-deterministic-name-shortening.md) | Deterministic shortening of names to 64 characters | Accepted | 2026-10-15 |
-| [0004](0004-merge-policy-spoolmandb-wins.md) | Merge policy: SpoolmanDB wins on duplicates, with a conflict report | Accepted | 2026-10-14 |
+| [0004](0004-merge-policy-spoolmandb-wins.md) | Merge policy: SpoolmanDB wins on duplicates, with a conflict report | Superseded by 0009 (proposed) | 2026-10-14 |
 | [0005](0005-multi-colour-mapping.md) | Multi-colour mapping: `color_hexes` plus direction, single-colour fallback | Accepted | 2026-10-15 |
 | [0006](0006-publish-via-scheduled-action-to-pages.md) | Publish via a scheduled Action to GitHub Pages | Accepted | 2026-10-14 |
-| [0007](0007-upstream-spoolman-exporter-to-ofd.md) | Upstream route: propose a Spoolman exporter to OFD | Proposed | 2026-10-15 |
+| [0007](0007-upstream-spoolman-exporter-to-ofd.md) | Upstream route: propose a Spoolman exporter to OFD | Accepted (merged upstream 2026-11-06) | 2026-10-15 |
 | [0008](0008-vendor-data-audit-conventions.md) | Vendor data audit conventions for upstream data PRs | Accepted | 2026-10-21 |
+| [0009](0009-ofd-catalog-wins-on-overlap.md) | Merge policy: OFD's published catalog wins on overlap, SpoolmanDB fills the gaps | Proposed | 2026-11-12 |
