@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-04T05:35:28+00:00",
-  "ofd_version": "2026.12.03",
-  "ofd_generated_at": "2026-12-03T22:21:59Z",
-  "ofd_version_changed_at": "2026-12-04T05:35:28+00:00",
+  "run_at": "2026-12-05T05:35:42+00:00",
+  "ofd_version": "2026.12.04",
+  "ofd_generated_at": "2026-12-04T22:17:14Z",
+  "ofd_version_changed_at": "2026-12-05T05:35:42+00:00",
   "spoolmandb_hash": "0d32511d656f18a8f2d5513da4de37f359f16db2f20991a671083381c08f5d66",
   "spoolmandb_changed_at": "2026-11-19T05:35:59+00:00",
   "inputs": {
@@ -15,8 +15,8 @@
       "sha256": "1e5e4764ed06f64964c8557ff3da306ac174d03c9775a64bc6e791eba0ecbdf9"
     },
     "ofd": {
-      "last_modified": "Thu, 03 Dec 2026 22:22:51 GMT",
-      "sha256": "029afd423e270db99fb051b994a10cbdb21d304b2ab823939df1e65bbbf5179d"
+      "last_modified": "Fri, 04 Dec 2026 22:18:25 GMT",
+      "sha256": "fdfd3be2cef666f2ef7638f43125b6a4c88eb2e7b83e944a41601d57b90b85d1"
     }
   },
   "freshness_mismatches": [],
@@ -37,8 +37,8 @@
   },
   "sources": {
     "ofd": {
-      "tag": "dataset-v2026.12.03",
-      "commit": "f0a1df03d81e9b378d489be281b53bdc16b43c4a"
+      "tag": "dataset-v2026.12.04",
+      "commit": "2c8c46571a1e4b254181ced6bb5dd43bbe394b02"
     },
     "spoolmandb": {
       "commit": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550"
