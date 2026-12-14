@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-12T05:38:26+00:00",
-  "ofd_version": "2026.12.11",
-  "ofd_generated_at": "2026-12-11T22:19:25Z",
-  "ofd_version_changed_at": "2026-12-12T05:38:26+00:00",
+  "run_at": "2026-12-14T05:42:09+00:00",
+  "ofd_version": "2026.12.13",
+  "ofd_generated_at": "2026-12-13T22:18:32Z",
+  "ofd_version_changed_at": "2026-12-14T05:42:09+00:00",
   "spoolmandb_hash": "0d32511d656f18a8f2d5513da4de37f359f16db2f20991a671083381c08f5d66",
   "spoolmandb_changed_at": "2026-11-19T05:35:59+00:00",
   "inputs": {
@@ -15,20 +15,20 @@
       "sha256": "1e5e4764ed06f64964c8557ff3da306ac174d03c9775a64bc6e791eba0ecbdf9"
     },
     "ofd": {
-      "last_modified": "Fri, 11 Dec 2026 22:20:14 GMT",
-      "sha256": "64f532e0cb3903a6cd337e6b4ce4d789db43d75d77954c58229f69555040bf09"
+      "last_modified": "Sun, 13 Dec 2026 22:19:23 GMT",
+      "sha256": "f71f291d2965b4702186abcd6cb2cffbfdaefd9afc8d56657b23e67cd8b0536e"
     }
   },
   "freshness_mismatches": [],
   "counts": {
     "spoolmandb_filaments": 10058,
     "spoolmandb_materials": 34,
-    "ofd_filaments": 25110
+    "ofd_filaments": 25318
   },
   "outputs": {
     "filaments.json": {
-      "count": 33640,
-      "sha256": "ad9a0a5c572a936965c08d1387e31496e678bd21eb2353c0ce86871969571955"
+      "count": 33848,
+      "sha256": "2ba74c1b8ec6e428809f0a7f6fafb074d28f382c8f6020c820ad988e2f4bd7f2"
     },
     "materials.json": {
       "count": 113,
@@ -37,8 +37,8 @@
   },
   "sources": {
     "ofd": {
-      "tag": "dataset-v2026.12.11",
-      "commit": "515062a5f4f74cdabce3e44f1b3ce53a56630eff"
+      "tag": "dataset-v2026.12.13",
+      "commit": "86cef8b3b3860a41cd32c37ac6ce87ab11fabc59"
     },
     "spoolmandb": {
       "commit": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550"
