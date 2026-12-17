@@ -1,5 +1,5 @@
 [
-{"material":"ABS","density":1.043,"extruder_temp":245,"bed_temp":100},
+{"material":"ABS","density":1.04,"extruder_temp":245,"bed_temp":100},
 {"material":"ASA","density":1.07,"extruder_temp":250,"bed_temp":100},
 {"material":"BVOH","density":1.14,"extruder_temp":212,"bed_temp":60},
 {"material":"CPE","density":1.25,"extruder_temp":255,"bed_temp":80},
