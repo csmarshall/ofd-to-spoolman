@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-19T05:34:57+00:00",
-  "ofd_version": "2026.12.18",
-  "ofd_generated_at": "2026-12-18T22:16:45Z",
-  "ofd_version_changed_at": "2026-12-18T05:35:36+00:00",
+  "run_at": "2026-12-20T05:35:43+00:00",
+  "ofd_version": "2026.12.19",
+  "ofd_generated_at": "2026-12-19T22:16:36Z",
+  "ofd_version_changed_at": "2026-12-20T05:35:43+00:00",
   "spoolmandb_hash": "1823cfd7f51f7be3438714ab590b7ffb58fe94c9fe6e706218a64559f2041a57",
   "spoolmandb_changed_at": "2026-12-16T05:36:24+00:00",
   "inputs": {
@@ -15,16 +15,16 @@
       "sha256": "1e5e4764ed06f64964c8557ff3da306ac174d03c9775a64bc6e791eba0ecbdf9"
     },
     "ofd_filaments": {
-      "last_modified": "Fri, 18 Dec 2026 22:17:50 GMT",
+      "last_modified": "Sat, 19 Dec 2026 22:17:28 GMT",
       "sha256": "6aa05bf5f9490ee0070a737a5bd63a9e692b35eb05a81cece6df93008dbf13a2"
     },
     "ofd_materials": {
-      "last_modified": "Fri, 18 Dec 2026 22:17:50 GMT",
+      "last_modified": "Sat, 19 Dec 2026 22:17:28 GMT",
       "sha256": "8e4a9e798d370cde2cb17f387ad926bd6f6f122f9e0e8dbbea9bca9ce3896a4d"
     },
     "ofd_manifest": {
-      "last_modified": "Fri, 18 Dec 2026 22:17:50 GMT",
-      "sha256": "dfdd19b6913db17ed66ff07cc3f6a9f97beac871e2b1d28701333a4b3168184a"
+      "last_modified": "Sat, 19 Dec 2026 22:17:29 GMT",
+      "sha256": "6278bf5dc6ff803df6bac352540ed89880e1893c2a4e233f1fd58ae28abce50b"
     }
   },
   "freshness_mismatches": [],
@@ -45,8 +45,8 @@
   },
   "sources": {
     "ofd": {
-      "tag": "dataset-v2026.12.18",
-      "commit": "5cc65466cbac35f6ceb37a79db35caa33d6e1b25"
+      "tag": "dataset-v2026.12.19",
+      "commit": "84ac0e91e82b645dd597452ba451c63c12ac117c"
     },
     "spoolmandb": {
       "commit": "b2fa97b3d01dca6f6caf3dd802a7299eff7d4e30"
