@@ -29,7 +29,7 @@
 {"material":"PPS","density":1.3,"extruder_temp":325,"bed_temp":105},
 {"material":"PPSU","density":1.28,"extruder_temp":375,"bed_temp":140},
 {"material":"PSU","density":1.24,"extruder_temp":365,"bed_temp":150},
-{"material":"PVA","density":1.23,"extruder_temp":210,"bed_temp":55},
+{"material":"PVA","density":1.23,"extruder_temp":215,"bed_temp":55},
 {"material":"PVB","density":1.1,"extruder_temp":215,"bed_temp":60},
 {"material":"PVC","density":1.24,"extruder_temp":null,"bed_temp":null},
 {"material":"PVDF","density":1.475,"extruder_temp":248,"bed_temp":90},
