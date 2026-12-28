@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-27T05:35:19+00:00",
-  "ofd_version": "2026.12.26",
-  "ofd_generated_at": "2026-12-26T22:16:41Z",
-  "ofd_version_changed_at": "2026-12-27T05:35:19+00:00",
+  "run_at": "2026-12-28T05:35:57+00:00",
+  "ofd_version": "2026.12.27",
+  "ofd_generated_at": "2026-12-27T22:16:41Z",
+  "ofd_version_changed_at": "2026-12-28T05:35:57+00:00",
   "spoolmandb_hash": "06da5bb62a2acee3e18642fd51ffddd70d871f4de051dc7a16b045c5ec800aaa",
   "spoolmandb_changed_at": "2026-12-22T05:35:25+00:00",
   "inputs": {
@@ -15,28 +15,28 @@
       "sha256": "1e5e4764ed06f64964c8557ff3da306ac174d03c9775a64bc6e791eba0ecbdf9"
     },
     "ofd_filaments": {
-      "last_modified": "Sat, 26 Dec 2026 22:17:26 GMT",
-      "sha256": "3fe01e260ea8f4b0fbdd73042a41bf5d8f109a118060227ae454bbe6886883e1"
+      "last_modified": "Sun, 27 Dec 2026 22:17:35 GMT",
+      "sha256": "38eb0048b79aa77a8dcee1e8222b98d5ce10833dc89b750628b097e8866f7bad"
     },
     "ofd_materials": {
-      "last_modified": "Sat, 26 Dec 2026 22:17:26 GMT",
+      "last_modified": "Sun, 27 Dec 2026 22:17:34 GMT",
       "sha256": "5d48c1187eb1e6d5ab790ded99eac1ff593c97c0d6a7542210b6f9ff37429d11"
     },
     "ofd_manifest": {
-      "last_modified": "Sat, 26 Dec 2026 22:17:28 GMT",
-      "sha256": "80c1fa093412656ae00487426bce647fd0534db021b73e43d025d5a99ddf8842"
+      "last_modified": "Sun, 27 Dec 2026 22:17:31 GMT",
+      "sha256": "b1c3e6275f1ca7ba6471c7b50caf558794f570ec8132f3dfcc16713da6c7dccd"
     }
   },
   "freshness_mismatches": [],
   "counts": {
     "spoolmandb_filaments": 10502,
     "spoolmandb_materials": 34,
-    "ofd_filaments": 26683
+    "ofd_filaments": 26684
   },
   "outputs": {
     "filaments.json": {
-      "count": 35549,
-      "sha256": "8a428abb8edec24e0b2dc5fadb7a7832a8c01870b547533c4aacc24763e8d830"
+      "count": 35550,
+      "sha256": "ab5ec9658d6fefe87f5ecd4b48440abce140423f9094b94252da276d1618f985"
     },
     "materials.json": {
       "count": 59,
@@ -45,8 +45,8 @@
   },
   "sources": {
     "ofd": {
-      "tag": "dataset-v2026.12.26",
-      "commit": "69001656922e5dd33fdab14798df8218d962d285"
+      "tag": "dataset-v2026.12.27",
+      "commit": "1e5406485175e9c4a42f69f707a929f5210837b3"
     },
     "spoolmandb": {
       "commit": "cda62b99cfb0879a21124ab6219365f3e8677879"
