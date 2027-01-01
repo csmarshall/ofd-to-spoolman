@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-31T05:35:52+00:00",
-  "ofd_version": "2026.12.30",
-  "ofd_generated_at": "2026-12-30T22:16:37Z",
-  "ofd_version_changed_at": "2026-12-31T05:35:52+00:00",
+  "run_at": "2027-01-01T05:35:42+00:00",
+  "ofd_version": "2026.12.31",
+  "ofd_generated_at": "2026-12-31T22:16:47Z",
+  "ofd_version_changed_at": "2027-01-01T05:35:42+00:00",
   "spoolmandb_hash": "06da5bb62a2acee3e18642fd51ffddd70d871f4de051dc7a16b045c5ec800aaa",
   "spoolmandb_changed_at": "2026-12-22T05:35:25+00:00",
   "inputs": {
@@ -15,38 +15,38 @@
       "sha256": "1e5e4764ed06f64964c8557ff3da306ac174d03c9775a64bc6e791eba0ecbdf9"
     },
     "ofd_filaments": {
-      "last_modified": "Wed, 30 Dec 2026 22:17:44 GMT",
-      "sha256": "08653f9740c4edd94a930663edc64906559166d8d899b09239a8271006f24ab1"
+      "last_modified": "Thu, 31 Dec 2026 22:17:51 GMT",
+      "sha256": "8303ed900ba2b31d2f3ef82946aa62633a1a57bdc76b7c8a2f04280b3c1e17b9"
     },
     "ofd_materials": {
-      "last_modified": "Wed, 30 Dec 2026 22:17:47 GMT",
-      "sha256": "5d48c1187eb1e6d5ab790ded99eac1ff593c97c0d6a7542210b6f9ff37429d11"
+      "last_modified": "Thu, 31 Dec 2026 22:17:51 GMT",
+      "sha256": "e4120960e80ecbbe4262b0009cabcc7193b356e1ff25d08afd976edb66641bbe"
     },
     "ofd_manifest": {
-      "last_modified": "Wed, 30 Dec 2026 22:17:48 GMT",
-      "sha256": "6ac6f42ab1531ae553b581b05cb505451237de7773ca8c3acdbce5e7a838de0e"
+      "last_modified": "Thu, 31 Dec 2026 22:17:52 GMT",
+      "sha256": "df77a2d5e1ad81de7ba8fac6e435ccfc2df4e1f2db7dbdde64e82d1a3f3a73db"
     }
   },
   "freshness_mismatches": [],
   "counts": {
     "spoolmandb_filaments": 10502,
     "spoolmandb_materials": 34,
-    "ofd_filaments": 26697
+    "ofd_filaments": 26707
   },
   "outputs": {
     "filaments.json": {
-      "count": 35563,
-      "sha256": "a4a3621e6ca68d25f4dcf6db6ad4fd8ddbbcec48cf05966062c80288cf142a8d"
+      "count": 35573,
+      "sha256": "330d283fa444c530c9e33dea0aebd85815b5b999df4bc771da05c6ab725f16ff"
     },
     "materials.json": {
       "count": 59,
-      "sha256": "05c02c72d93b291a304381f4bf3a3007a66d42e3064b19c9ac91949f88fe0833"
+      "sha256": "6d6f54059e504304cde5ec314bee4e8568d54c8e5b66c4a8e7af7d3770c9b12b"
     }
   },
   "sources": {
     "ofd": {
-      "tag": "dataset-v2026.12.30",
-      "commit": "5c1a48cc0146d85c0c5500c41e27cdfc2a66d488"
+      "tag": "dataset-v2026.12.31",
+      "commit": "907dd68666339ebb9fdf4cd6a4ffa977a72540d1"
     },
     "spoolmandb": {
       "commit": "cda62b99cfb0879a21124ab6219365f3e8677879"
